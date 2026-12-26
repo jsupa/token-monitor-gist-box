@@ -63,7 +63,8 @@
     ],
     "globals": {
       "ts-jest": {
-        "babelConfig": false
+        "babelConfig": false,
+        "tsConfig": "<rootDir>/tests/tsconfig.json"
       }
     }
   }
